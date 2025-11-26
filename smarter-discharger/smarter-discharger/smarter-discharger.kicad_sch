@@ -11,6 +11,191 @@
 		(company "HA7DN")
 	)
 	(lib_symbols
+		(symbol "74xGxx:74AHCT1G08"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -2.54 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "74AHCT1G08"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Single AND Gate, Low-Voltage CMOS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Single Gate AND LVC CMOS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT* SG-*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "74AHCT1G08_0_1"
+				(arc
+					(start 0 5.08)
+					(mid 5.0579 0)
+					(end 0 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -5.08) (xy -7.62 -5.08) (xy -7.62 5.08) (xy 0 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "74AHCT1G08_1_1"
+				(pin input line
+					(at -15.24 2.54 0)
+					(length 7.62)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 -2.54 0)
+					(length 7.62)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 10.16 270)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 0 180)
+					(length 7.62)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Amplifier_Current:INA180B1"
 			(pin_names
 				(offset 0.127)
@@ -189,7 +374,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Amplifier_Operational:LMV358"
+		(symbol "Amplifier_Operational:LMV324"
 			(pin_names
 				(offset 0.127)
 			)
@@ -205,7 +390,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "LMV358"
+			(property "Value" "LMV324"
 				(at 0 -5.08 0)
 				(effects
 					(font
@@ -215,7 +400,7 @@
 				)
 			)
 			(property "Footprint" ""
-				(at 0 0 0)
+				(at -1.27 2.54 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -224,7 +409,7 @@
 				)
 			)
 			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lmv324.pdf"
-				(at 0 0 0)
+				(at 1.27 5.08 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -232,7 +417,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Dual Low-Voltage Rail-to-Rail Output Operational Amplifiers, SOIC-8/SSOP-8"
+			(property "Description" "Quad Low-Voltage Rail-to-Rail Output Operational Amplifier, SOIC-14/SSOP-14"
 				(at 0 0 0)
 				(effects
 					(font
@@ -249,7 +434,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "single opamp"
+			(property "ki_keywords" "quad opamp"
 				(at 0 0 0)
 				(effects
 					(font
@@ -258,7 +443,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*"
+			(property "ki_fp_filters" "SOIC*3.9x8.7mm*P1.27mm* DIP*W7.62mm* TSSOP*4.4x5mm*P0.65mm* SSOP*5.3x6.2mm*P0.65mm* MSOP*3x3mm*P0.5mm*"
 				(at 0 0 0)
 				(effects
 					(font
@@ -267,7 +452,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "LMV358_1_1"
+			(symbol "LMV324_1_1"
 				(polyline
 					(pts
 						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
@@ -335,7 +520,7 @@
 					)
 				)
 			)
-			(symbol "LMV358_2_1"
+			(symbol "LMV324_2_1"
 				(polyline
 					(pts
 						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
@@ -403,7 +588,143 @@
 					)
 				)
 			)
-			(symbol "LMV358_3_1"
+			(symbol "LMV324_3_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "LMV324_4_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "LMV324_5_1"
 				(pin power_in line
 					(at -2.54 7.62 270)
 					(length 3.81)
@@ -414,7 +735,7 @@
 							)
 						)
 					)
-					(number "8"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -432,7 +753,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "11"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3532,6 +3853,305 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Transistor_FET:BSS138"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "BSS138"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
+				(at 5.08 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "N-Channel MOSFET"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "BSS138_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381) (xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BSS138_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Transistor_FET:IRLZ44N"
 			(pin_numbers
 				(hide yes)
@@ -4652,7 +5272,7 @@
 		(at 231.14 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a9c320db-a471-4ad4-86b4-7ca856a413e2")
+		(uuid "b12b2432-73e5-409e-914c-9d7bc5980325")
 	)
 	(junction
 		(at 54.61 134.62)
@@ -7479,6 +8099,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:BSS138")
+		(at 265.43 80.01 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0c2ae737-e6f8-41e2-9889-f6c86f0749c8")
+		(property "Reference" "Q3"
+			(at 271.78 78.7399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BSS138"
+			(at 271.78 81.2799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 270.51 81.915 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
+			(at 270.51 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+			(at 265.43 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "50dacf60-b3ab-44bd-b678-32ee4cf670df")
+		)
+		(pin "2"
+			(uuid "78ec50aa-6b57-45ef-8f6d-9bd20063dc8c")
+		)
+		(pin "1"
+			(uuid "dbe14368-e05a-4279-89be-41165e817f4f")
+		)
+		(instances
+			(project ""
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D")
 		(at 106.68 73.66 270)
 		(unit 1)
@@ -7562,6 +8258,121 @@
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "D1")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:LMV324")
+		(at 233.68 45.72 0)
+		(unit 5)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1a3d0a5f-e567-4ae1-8b87-e36dd7f558be")
+		(property "Reference" "U3"
+			(at 232.41 44.4499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LMV324"
+			(at 232.41 46.9899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 232.41 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lmv324.pdf"
+			(at 234.95 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Quad Low-Voltage Rail-to-Rail Output Operational Amplifier, SOIC-14/SSOP-14"
+			(at 233.68 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "HESTORE" "100.396.54"
+			(at 233.68 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "9cf0b1b0-9f07-4cc1-a121-690445dcad3d")
+		)
+		(pin "2"
+			(uuid "b51595c4-f926-4aa9-8c5f-1ce3a551369b")
+		)
+		(pin "13"
+			(uuid "8df8107c-3995-458d-ad35-1900c40fbf79")
+		)
+		(pin "6"
+			(uuid "3eadfb1c-eeb5-4ecd-8869-f53b53d19cad")
+		)
+		(pin "5"
+			(uuid "c8ef777a-e45c-4e58-9fda-b31273c45b09")
+		)
+		(pin "3"
+			(uuid "a9f62e83-b561-4135-a970-f3383b3b405f")
+		)
+		(pin "10"
+			(uuid "71627603-b4ec-46a4-bc5c-2f32b05c5857")
+		)
+		(pin "8"
+			(uuid "d5eb1d65-2f0b-48a5-8ded-370b77ec7b39")
+		)
+		(pin "12"
+			(uuid "82b96ce3-07ed-4dcb-909c-700612344395")
+		)
+		(pin "11"
+			(uuid "9dbc8628-458b-4eeb-a52f-7f30b865ce55")
+		)
+		(pin "14"
+			(uuid "ffaeb37e-7d05-4da7-b962-b6bfb9a90fbe")
+		)
+		(pin "9"
+			(uuid "99416cd3-b666-419c-b5e3-3b349d554644")
+		)
+		(pin "1"
+			(uuid "05eb4cec-1a80-40c2-a4b8-5c9a41ee740f")
+		)
+		(pin "4"
+			(uuid "946d8b10-a7cf-464e-bbd6-24a7be8b08fc")
+		)
+		(instances
+			(project ""
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "U3")
+					(unit 5)
 				)
 			)
 		)
@@ -8059,103 +8870,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:LMV358")
-		(at 233.68 45.72 0)
-		(unit 3)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "53bb118a-6831-43e5-b2fe-bc745a073324")
-		(property "Reference" "U1"
-			(at 232.41 44.4499 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "LMV358"
-			(at 232.41 46.9899 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 233.68 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lmv324.pdf"
-			(at 233.68 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Dual Low-Voltage Rail-to-Rail Output Operational Amplifiers, SOIC-8/SSOP-8"
-			(at 233.68 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HESTORE" "100.446.11"
-			(at 233.68 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "f2d34fdc-d57e-4be5-a9c6-7cfe2bef3722")
-		)
-		(pin "1"
-			(uuid "6f69e8a5-4ca9-429a-af7b-88557b13321d")
-		)
-		(pin "5"
-			(uuid "db0dc896-2eb4-4b1f-8abb-65198e092729")
-		)
-		(pin "4"
-			(uuid "d77befa6-9f7e-4f7e-816c-37588caaf78b")
-		)
-		(pin "6"
-			(uuid "58c99107-d2ce-44a9-a5d5-fbb9be58767a")
-		)
-		(pin "2"
-			(uuid "0feb54e4-9433-4c6e-961f-b8b2e8a64ae5")
-		)
-		(pin "8"
-			(uuid "bbae2d84-6c84-436f-a06f-78863555f5a8")
-		)
-		(pin "7"
-			(uuid "d80172dd-edb4-4de8-9b9f-cc6ccf9e29ec")
-		)
-		(instances
-			(project ""
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "U1")
-					(unit 3)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 95.25 74.93 0)
 		(unit 1)
@@ -8350,101 +9064,6 @@
 			(project "Arduino_Uno"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Amplifier_Operational:LMV358")
-		(at 127 59.69 0)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "6806fd61-6f01-4524-afc2-a5397a70a71c")
-		(property "Reference" "U1"
-			(at 128.524 64.008 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LMV358"
-			(at 128.524 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 127 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lmv324.pdf"
-			(at 127 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Dual Low-Voltage Rail-to-Rail Output Operational Amplifiers, SOIC-8/SSOP-8"
-			(at 127 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HESTORE" "100.446.11"
-			(at 127 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "f2d34fdc-d57e-4be5-a9c6-7cfe2bef3723")
-		)
-		(pin "1"
-			(uuid "6f69e8a5-4ca9-429a-af7b-88557b13321e")
-		)
-		(pin "5"
-			(uuid "db0dc896-2eb4-4b1f-8abb-65198e09272a")
-		)
-		(pin "4"
-			(uuid "d77befa6-9f7e-4f7e-816c-37588caaf78c")
-		)
-		(pin "6"
-			(uuid "58c99107-d2ce-44a9-a5d5-fbb9be58767b")
-		)
-		(pin "2"
-			(uuid "0feb54e4-9433-4c6e-961f-b8b2e8a64ae6")
-		)
-		(pin "8"
-			(uuid "bbae2d84-6c84-436f-a06f-78863555f5a9")
-		)
-		(pin "7"
-			(uuid "d80172dd-edb4-4de8-9b9f-cc6ccf9e29ed")
-		)
-		(instances
-			(project ""
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -8841,41 +9460,33 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:LMV358")
-		(at 154.94 119.38 0)
-		(unit 2)
+		(lib_id "74xGxx:74AHCT1G08")
+		(at 265.43 102.87 0)
+		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "7bd07c4f-eb7e-4523-af9b-a820c3830ad2")
+		(fields_autoplaced yes)
+		(uuid "7db08df0-8ae4-4900-bd9f-02509d31b0c7")
 		(property "Reference" "U1"
-			(at 154.94 109.22 0)
+			(at 278.13 96.4498 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "LMV358"
-			(at 154.94 111.76 0)
+		(property "Value" "74AHCT1G08"
+			(at 278.13 98.9898 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 154.94 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lmv324.pdf"
-			(at 154.94 119.38 0)
+		(property "Footprint" ""
+			(at 265.43 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8883,8 +9494,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Dual Low-Voltage Rail-to-Rail Output Operational Amplifiers, SOIC-8/SSOP-8"
-			(at 154.94 119.38 0)
+		(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
+			(at 265.43 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8892,8 +9503,8 @@
 				(hide yes)
 			)
 		)
-		(property "HESTORE" "100.446.11"
-			(at 154.94 119.38 0)
+		(property "Description" "Single AND Gate, Low-Voltage CMOS"
+			(at 265.43 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8901,35 +9512,35 @@
 				(hide yes)
 			)
 		)
-		(pin "3"
-			(uuid "f2d34fdc-d57e-4be5-a9c6-7cfe2bef3724")
+		(property "HESTORE" "100.013.34"
+			(at 265.43 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "1"
-			(uuid "6f69e8a5-4ca9-429a-af7b-88557b13321f")
-		)
-		(pin "5"
-			(uuid "db0dc896-2eb4-4b1f-8abb-65198e09272b")
-		)
-		(pin "4"
-			(uuid "d77befa6-9f7e-4f7e-816c-37588caaf78d")
-		)
-		(pin "6"
-			(uuid "58c99107-d2ce-44a9-a5d5-fbb9be58767c")
+			(uuid "e69f9eee-38c7-4bb6-88e9-36fcbcedae8a")
 		)
 		(pin "2"
-			(uuid "0feb54e4-9433-4c6e-961f-b8b2e8a64ae7")
+			(uuid "91188bd5-0cf6-4c6a-9405-57abcc5d685a")
 		)
-		(pin "8"
-			(uuid "bbae2d84-6c84-436f-a06f-78863555f5aa")
+		(pin "3"
+			(uuid "5756847e-35d1-4d18-95ad-ba3f126c1500")
 		)
-		(pin "7"
-			(uuid "d80172dd-edb4-4de8-9b9f-cc6ccf9e29ee")
+		(pin "4"
+			(uuid "867774a7-08d1-4216-83b6-7a48ce78f528")
+		)
+		(pin "5"
+			(uuid "ae6d71e5-a657-47b6-8177-18a67ef0d703")
 		)
 		(instances
 			(project ""
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "U1")
-					(unit 2)
+					(unit 1)
 				)
 			)
 		)
@@ -9091,6 +9702,119 @@
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "Q2")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:LMV324")
+		(at 271.78 50.8 0)
+		(unit 4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8e167cf5-2482-48fd-8db0-fef8680a452d")
+		(property "Reference" "U3"
+			(at 271.78 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LMV324"
+			(at 271.78 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 270.51 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lmv324.pdf"
+			(at 273.05 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Quad Low-Voltage Rail-to-Rail Output Operational Amplifier, SOIC-14/SSOP-14"
+			(at 271.78 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "HESTORE" "100.396.54"
+			(at 271.78 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "9cf0b1b0-9f07-4cc1-a121-690445dcad3d")
+		)
+		(pin "2"
+			(uuid "b51595c4-f926-4aa9-8c5f-1ce3a551369b")
+		)
+		(pin "13"
+			(uuid "8df8107c-3995-458d-ad35-1900c40fbf79")
+		)
+		(pin "6"
+			(uuid "3eadfb1c-eeb5-4ecd-8869-f53b53d19cad")
+		)
+		(pin "5"
+			(uuid "c8ef777a-e45c-4e58-9fda-b31273c45b09")
+		)
+		(pin "3"
+			(uuid "a9f62e83-b561-4135-a970-f3383b3b405f")
+		)
+		(pin "10"
+			(uuid "71627603-b4ec-46a4-bc5c-2f32b05c5857")
+		)
+		(pin "8"
+			(uuid "d5eb1d65-2f0b-48a5-8ded-370b77ec7b39")
+		)
+		(pin "12"
+			(uuid "82b96ce3-07ed-4dcb-909c-700612344395")
+		)
+		(pin "11"
+			(uuid "9dbc8628-458b-4eeb-a52f-7f30b865ce55")
+		)
+		(pin "14"
+			(uuid "ffaeb37e-7d05-4da7-b962-b6bfb9a90fbe")
+		)
+		(pin "9"
+			(uuid "99416cd3-b666-419c-b5e3-3b349d554644")
+		)
+		(pin "1"
+			(uuid "05eb4cec-1a80-40c2-a4b8-5c9a41ee740f")
+		)
+		(pin "4"
+			(uuid "946d8b10-a7cf-464e-bbd6-24a7be8b08fc")
+		)
+		(instances
+			(project ""
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "U3")
+					(unit 4)
 				)
 			)
 		)
@@ -9445,6 +10169,119 @@
 		)
 	)
 	(symbol
+		(lib_id "Amplifier_Operational:LMV324")
+		(at 154.94 119.38 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a8e05a86-3218-46d1-9d76-5deb5a1951c2")
+		(property "Reference" "U3"
+			(at 154.94 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LMV324"
+			(at 154.94 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lmv324.pdf"
+			(at 156.21 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Quad Low-Voltage Rail-to-Rail Output Operational Amplifier, SOIC-14/SSOP-14"
+			(at 154.94 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "HESTORE" "100.396.54"
+			(at 154.94 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "9cf0b1b0-9f07-4cc1-a121-690445dcad3d")
+		)
+		(pin "2"
+			(uuid "b51595c4-f926-4aa9-8c5f-1ce3a551369b")
+		)
+		(pin "13"
+			(uuid "8df8107c-3995-458d-ad35-1900c40fbf79")
+		)
+		(pin "6"
+			(uuid "3eadfb1c-eeb5-4ecd-8869-f53b53d19cad")
+		)
+		(pin "5"
+			(uuid "c8ef777a-e45c-4e58-9fda-b31273c45b09")
+		)
+		(pin "3"
+			(uuid "a9f62e83-b561-4135-a970-f3383b3b405f")
+		)
+		(pin "10"
+			(uuid "71627603-b4ec-46a4-bc5c-2f32b05c5857")
+		)
+		(pin "8"
+			(uuid "d5eb1d65-2f0b-48a5-8ded-370b77ec7b39")
+		)
+		(pin "12"
+			(uuid "82b96ce3-07ed-4dcb-909c-700612344395")
+		)
+		(pin "11"
+			(uuid "9dbc8628-458b-4eeb-a52f-7f30b865ce55")
+		)
+		(pin "14"
+			(uuid "ffaeb37e-7d05-4da7-b962-b6bfb9a90fbe")
+		)
+		(pin "9"
+			(uuid "99416cd3-b666-419c-b5e3-3b349d554644")
+		)
+		(pin "1"
+			(uuid "05eb4cec-1a80-40c2-a4b8-5c9a41ee740f")
+		)
+		(pin "4"
+			(uuid "946d8b10-a7cf-464e-bbd6-24a7be8b08fc")
+		)
+		(instances
+			(project ""
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "U3")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 72.39 146.05 0)
 		(unit 1)
@@ -9678,6 +10515,119 @@
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:LMV324")
+		(at 127 59.69 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bf32aaf7-5ecf-41d1-8c61-98a19e1d0b57")
+		(property "Reference" "U3"
+			(at 127.254 51.308 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LMV324"
+			(at 126.746 53.594 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lmv324.pdf"
+			(at 128.27 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Quad Low-Voltage Rail-to-Rail Output Operational Amplifier, SOIC-14/SSOP-14"
+			(at 127 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "HESTORE" "100.396.54"
+			(at 127 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "9cf0b1b0-9f07-4cc1-a121-690445dcad3d")
+		)
+		(pin "2"
+			(uuid "b51595c4-f926-4aa9-8c5f-1ce3a551369b")
+		)
+		(pin "13"
+			(uuid "8df8107c-3995-458d-ad35-1900c40fbf79")
+		)
+		(pin "6"
+			(uuid "3eadfb1c-eeb5-4ecd-8869-f53b53d19cad")
+		)
+		(pin "5"
+			(uuid "c8ef777a-e45c-4e58-9fda-b31273c45b09")
+		)
+		(pin "3"
+			(uuid "a9f62e83-b561-4135-a970-f3383b3b405f")
+		)
+		(pin "10"
+			(uuid "71627603-b4ec-46a4-bc5c-2f32b05c5857")
+		)
+		(pin "8"
+			(uuid "d5eb1d65-2f0b-48a5-8ded-370b77ec7b39")
+		)
+		(pin "12"
+			(uuid "82b96ce3-07ed-4dcb-909c-700612344395")
+		)
+		(pin "11"
+			(uuid "9dbc8628-458b-4eeb-a52f-7f30b865ce55")
+		)
+		(pin "14"
+			(uuid "ffaeb37e-7d05-4da7-b962-b6bfb9a90fbe")
+		)
+		(pin "9"
+			(uuid "99416cd3-b666-419c-b5e3-3b349d554644")
+		)
+		(pin "1"
+			(uuid "05eb4cec-1a80-40c2-a4b8-5c9a41ee740f")
+		)
+		(pin "4"
+			(uuid "946d8b10-a7cf-464e-bbd6-24a7be8b08fc")
+		)
+		(instances
+			(project ""
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -10691,6 +11641,119 @@
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "R1")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:LMV324")
+		(at 265.43 137.16 0)
+		(unit 3)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ffa1ca47-8c24-4371-854d-ddcf655478ae")
+		(property "Reference" "U3"
+			(at 265.43 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LMV324"
+			(at 265.43 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 264.16 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lmv324.pdf"
+			(at 266.7 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Quad Low-Voltage Rail-to-Rail Output Operational Amplifier, SOIC-14/SSOP-14"
+			(at 265.43 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "HESTORE" "100.396.54"
+			(at 265.43 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "7"
+			(uuid "9cf0b1b0-9f07-4cc1-a121-690445dcad3d")
+		)
+		(pin "2"
+			(uuid "b51595c4-f926-4aa9-8c5f-1ce3a551369b")
+		)
+		(pin "13"
+			(uuid "8df8107c-3995-458d-ad35-1900c40fbf79")
+		)
+		(pin "6"
+			(uuid "3eadfb1c-eeb5-4ecd-8869-f53b53d19cad")
+		)
+		(pin "5"
+			(uuid "c8ef777a-e45c-4e58-9fda-b31273c45b09")
+		)
+		(pin "3"
+			(uuid "a9f62e83-b561-4135-a970-f3383b3b405f")
+		)
+		(pin "10"
+			(uuid "71627603-b4ec-46a4-bc5c-2f32b05c5857")
+		)
+		(pin "8"
+			(uuid "d5eb1d65-2f0b-48a5-8ded-370b77ec7b39")
+		)
+		(pin "12"
+			(uuid "82b96ce3-07ed-4dcb-909c-700612344395")
+		)
+		(pin "11"
+			(uuid "9dbc8628-458b-4eeb-a52f-7f30b865ce55")
+		)
+		(pin "14"
+			(uuid "ffaeb37e-7d05-4da7-b962-b6bfb9a90fbe")
+		)
+		(pin "9"
+			(uuid "99416cd3-b666-419c-b5e3-3b349d554644")
+		)
+		(pin "1"
+			(uuid "05eb4cec-1a80-40c2-a4b8-5c9a41ee740f")
+		)
+		(pin "4"
+			(uuid "946d8b10-a7cf-464e-bbd6-24a7be8b08fc")
+		)
+		(instances
+			(project ""
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "U3")
+					(unit 3)
 				)
 			)
 		)
