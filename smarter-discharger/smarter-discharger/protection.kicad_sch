@@ -1063,10 +1063,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Relay:Relay_SPDT"
-			(pin_names
-				(hide yes)
-			)
+		(symbol "Relay:G5V-1"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1079,7 +1076,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "Relay_SPDT"
+			(property "Value" "G5V-1"
 				(at 11.43 1.27 0)
 				(effects
 					(font
@@ -1088,17 +1085,16 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" ""
-				(at 11.43 -1.27 0)
+			(property "Footprint" "Relay_THT:Relay_SPDT_Omron_G5V-1"
+				(at 28.702 -0.762 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g5v_1.pdf"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1107,7 +1103,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Relay SPDT, monostable, EN50005"
+			(property "Description" "Ultra-miniature, Highly Sensitive SPDT Relay for Signal Circuits"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1116,7 +1112,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "1P2T 1-Form-C single pole throw"
+			(property "ki_keywords" "Single Pole Relay SPDT"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1125,7 +1121,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "Relay?SPDT*"
+			(property "ki_fp_filters" "Relay*SPDT*Omron*G5V?1*"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1134,7 +1130,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "Relay_SPDT_0_0"
+			(symbol "G5V-1_0_0"
 				(polyline
 					(pts
 						(xy 7.62 5.08) (xy 7.62 2.54) (xy 6.985 3.175) (xy 7.62 3.81)
@@ -1148,7 +1144,7 @@
 					)
 				)
 			)
-			(symbol "Relay_SPDT_0_1"
+			(symbol "G5V-1_0_1"
 				(rectangle
 					(start -10.16 5.08)
 					(end 10.16 -5.08)
@@ -1304,7 +1300,7 @@
 					)
 				)
 			)
-			(symbol "Relay_SPDT_1_1"
+			(symbol "G5V-1_1_1"
 				(pin passive line
 					(at -5.08 7.62 270)
 					(length 2.54)
@@ -1315,7 +1311,7 @@
 							)
 						)
 					)
-					(number "A1"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1333,7 +1329,7 @@
 							)
 						)
 					)
-					(number "A2"
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1351,7 +1347,7 @@
 							)
 						)
 					)
-					(number "12"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1369,7 +1365,26 @@
 							)
 						)
 					)
-					(number "11"
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -7.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1387,7 +1402,7 @@
 							)
 						)
 					)
-					(number "14"
+					(number "10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2891,6 +2906,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Relay:G5V-1")
+		(at 157.48 54.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3a1ecc33-fc49-432a-908d-84b695906ead")
+		(property "Reference" "K1"
+			(at 168.91 53.3399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "HFD23/005-1ZP"
+			(at 168.91 55.8799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_SPDT_Omron_G5V-1"
+			(at 186.182 55.372 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g5v_1.pdf"
+			(at 157.48 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Ultra-miniature, Highly Sensitive SPDT Relay for Signal Circuits"
+			(at 157.48 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "6"
+			(uuid "e9139628-c1a5-4db6-8c1c-3d39245aa484")
+		)
+		(pin "2"
+			(uuid "8efe5daf-5fcc-4218-b4b3-8877ecca7bea")
+		)
+		(pin "10"
+			(uuid "b0cca6f1-459e-4e3c-a849-0ff0d96cb2a3")
+		)
+		(pin "5"
+			(uuid "c05c5c85-68a0-42ca-a0f3-55a2c2139cb6")
+		)
+		(pin "1"
+			(uuid "595bb118-eb52-4e84-a680-3aae5872fafb")
+		)
+		(pin "9"
+			(uuid "2199dbe5-4178-40cf-9f03-6655df7544f1")
+		)
+		(instances
+			(project ""
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/48c2ef28-361a-4970-a724-5c050ad493b1"
+					(reference "K1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 237.49 102.87 90)
 		(mirror x)
@@ -3397,86 +3494,6 @@
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/48c2ef28-361a-4970-a724-5c050ad493b1"
 					(reference "#PWR022")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Relay:Relay_SPDT")
-		(at 157.48 54.61 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "95494a6f-5334-4f57-89e7-4ca3a27bbb9d")
-		(property "Reference" "K1"
-			(at 168.91 53.3399 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "HFD23/005-1ZP"
-			(at 168.91 55.8799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Relay_THT:Relay_SPDT_HsinDa_Y14"
-			(at 168.91 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 157.48 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Relay SPDT, monostable, EN50005"
-			(at 157.48 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "A1"
-			(uuid "a57fe73f-8e79-4ab3-a578-e6f1a9423b73")
-		)
-		(pin "14"
-			(uuid "270b7516-3be2-4649-9431-6ef9c358e118")
-		)
-		(pin "11"
-			(uuid "a73a553e-a33c-46c3-a868-28663de59c56")
-		)
-		(pin "A2"
-			(uuid "6861d2c8-0224-464d-bed2-c28dfa1f2705")
-		)
-		(pin "12"
-			(uuid "c9f8701d-c69f-4a54-8da5-2f3a6a909260")
-		)
-		(instances
-			(project "smarter-discharger"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/48c2ef28-361a-4970-a724-5c050ad493b1"
-					(reference "K1")
 					(unit 1)
 				)
 			)
