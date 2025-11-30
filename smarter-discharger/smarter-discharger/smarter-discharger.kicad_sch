@@ -4914,7 +4914,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000056d71773")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 39.37 29.21 0)
 			(effects
 				(font
@@ -4983,7 +4983,7 @@
 		(instances
 			(project "Arduino_Uno"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "J2")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -5190,7 +5190,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000056d72368")
-		(property "Reference" "J4"
+		(property "Reference" "J2"
 			(at 57.15 24.13 0)
 			(effects
 				(font
@@ -5265,7 +5265,7 @@
 		(instances
 			(project "Arduino_Uno"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "J4")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -5423,7 +5423,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000056d734d0")
-		(property "Reference" "J5"
+		(property "Reference" "J4"
 			(at 57.15 57.15 0)
 			(effects
 				(font
@@ -5492,7 +5492,7 @@
 		(instances
 			(project "Arduino_Uno"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "J5")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -7402,7 +7402,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fcc223f6-7165-431f-9b38-25ba359e459a")
-		(property "Reference" "J1"
+		(property "Reference" "J5"
 			(at 27.94 151.13 0)
 			(effects
 				(font
@@ -7469,7 +7469,7 @@
 		(instances
 			(project ""
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "J1")
+					(reference "J5")
 					(unit 1)
 				)
 			)
