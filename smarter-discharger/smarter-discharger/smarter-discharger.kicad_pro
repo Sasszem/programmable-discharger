@@ -676,6 +676,14 @@
     [
       "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55",
       "Root"
+    ],
+    [
+      "0252167a-a1ab-4d38-9d2e-5545dcb76ade",
+      "Programmable current sink"
+    ],
+    [
+      "48c2ef28-361a-4970-a724-5c050ad493b1",
+      "Battery protection"
     ]
   ],
   "text_variables": {}
