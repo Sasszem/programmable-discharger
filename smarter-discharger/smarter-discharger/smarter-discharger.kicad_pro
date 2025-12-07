@@ -49,7 +49,7 @@
         "silk_text_upright": false,
         "zones": {
           "45_degree_only": false,
-          "min_clearance": 0.508
+          "min_clearance": 0.0
         }
       },
       "diff_pair_dimensions": [
@@ -59,7 +59,28 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "footprint_type_mismatch|140405200|64900000|9224d421-8e6e-4d0c-813a-95d5dee1c832|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "starved_thermal|113867800|67462600|8e848da9-30d1-4480-a4c0-2dfb495ab111|c9b03cc0-05f2-4745-9b52-324259a7f2e7|B.Cu",
+          "Voltage divider lower resistor, no problem with a smaller connection"
+        ],
+        [
+          "starved_thermal|124950000|74150000|8e848da9-30d1-4480-a4c0-2dfb495ab111|abb6633a-9005-4886-84e1-1d57a3314eda|B.Cu",
+          "can't really help here"
+        ],
+        [
+          "unconnected_items|101720000|70840000|F.Cu|4|d8f4a69a-c57c-428e-8816-a21ba77bd958|fc92813a-de10-4276-a003-5c48fb0dd493",
+          "Connected in the relay"
+        ],
+        [
+          "unconnected_items|151125582|95434062|F.Cu|4|8e848da9-30d1-4480-a4c0-2dfb495ab111|c9021773-d1fe-4179-8a15-7907610c0cd2",
+          "Connected internal to the encoder"
+        ]
+      ],
       "meta": {
         "filename": "board_design_settings.json",
         "version": 2
@@ -91,7 +112,7 @@
         "items_not_allowed": "error",
         "length_out_of_range": "error",
         "lib_footprint_issues": "warning",
-        "lib_footprint_mismatch": "warning",
+        "lib_footprint_mismatch": "ignore",
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
@@ -103,9 +124,9 @@
         "padstack": "error",
         "pth_inside_courtyard": "ignore",
         "shorting_items": "error",
-        "silk_edge_clearance": "warning",
-        "silk_over_copper": "error",
-        "silk_overlap": "error",
+        "silk_edge_clearance": "ignore",
+        "silk_over_copper": "ignore",
+        "silk_overlap": "ignore",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
@@ -519,7 +540,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "./",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",

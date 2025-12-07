@@ -1001,7 +1001,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+5V"
+		(symbol "power:+5VP"
 			(power)
 			(pin_numbers
 				(hide yes)
@@ -1022,7 +1022,7 @@
 					(hide yes)
 				)
 			)
-			(property "Value" "+5V"
+			(property "Value" "+5VP"
 				(at 0 3.556 0)
 				(effects
 					(font
@@ -1048,7 +1048,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(property "Description" "Power symbol creates a global label with name \"+5VP\""
 				(at 0 0 0)
 				(effects
 					(font
@@ -1066,7 +1066,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "+5V_0_1"
+			(symbol "+5VP_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy 0 2.54)
@@ -1104,7 +1104,7 @@
 					)
 				)
 			)
-			(symbol "+5V_1_1"
+			(symbol "+5VP_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -1270,7 +1270,7 @@
 	)
 	(text "0 - 3V3\n"
 		(exclude_from_sim no)
-		(at 100.33 71.12 0)
+		(at 80.01 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1279,10 +1279,10 @@
 		(uuid "ff9aa2f2-1148-48c9-aad1-fabd9b99d77b")
 	)
 	(junction
-		(at 149.86 99.06)
+		(at 163.83 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2b6498bb-aae3-4cf4-a465-f1dd468f2065")
+		(uuid "2f0023ae-e1b7-444f-b7fe-a01e75170cea")
 	)
 	(junction
 		(at 149.86 114.3)
@@ -1297,14 +1297,24 @@
 		(uuid "a571143a-bfcd-40b4-a289-fd8b96472a14")
 	)
 	(junction
-		(at 138.43 71.12)
+		(at 153.67 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f69141c6-21ae-471d-97fb-9362914686d9")
+		(uuid "d9513600-2569-44e7-a07c-985e2d9412a2")
 	)
 	(wire
 		(pts
-			(xy 87.63 63.5) (xy 107.95 63.5)
+			(xy 153.67 71.12) (xy 156.21 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03301284-4485-4843-bb41-53ddfa4989cf")
+	)
+	(wire
+		(pts
+			(xy 67.31 63.5) (xy 87.63 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1314,17 +1324,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 71.12) (xy 123.19 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f171926-9220-47bf-9c50-8ef2191d6bba")
-	)
-	(wire
-		(pts
-			(xy 59.69 63.5) (xy 80.01 63.5)
+			(xy 39.37 63.5) (xy 59.69 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1334,23 +1334,13 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 71.12) (xy 142.24 71.12)
+			(xy 153.67 71.12) (xy 153.67 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "287ce7c3-25db-41a2-991a-fb23645b499b")
-	)
-	(wire
-		(pts
-			(xy 107.95 78.74) (xy 107.95 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "384d5385-bdfb-4105-a5bb-ade8bd6a067d")
+		(uuid "17977a5b-a07b-424e-a31c-2253beec90b9")
 	)
 	(wire
 		(pts
@@ -1364,23 +1354,23 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 71.12) (xy 138.43 71.12)
+			(xy 153.67 83.82) (xy 153.67 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "73f5b9da-066e-43a8-917c-7a4e7168b9b9")
+		(uuid "72f82226-c44e-4b89-a883-dabcc5590b0c")
 	)
 	(wire
 		(pts
-			(xy 138.43 83.82) (xy 138.43 86.36)
+			(xy 116.84 71.12) (xy 125.73 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "743924b1-ca5d-43f5-9466-4912b193f5a3")
+		(uuid "78936187-d66a-47cf-9e06-c27423d61d22")
 	)
 	(wire
 		(pts
@@ -1394,7 +1384,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 78.74) (xy 80.01 78.74)
+			(xy 54.61 78.74) (xy 59.69 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1404,13 +1394,33 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 63.5) (xy 107.95 68.58)
+			(xy 67.31 78.74) (xy 87.63 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e13de5a-d7d8-4d7d-9e92-c216fdf02643")
+	)
+	(wire
+		(pts
+			(xy 87.63 63.5) (xy 87.63 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "80aed1a5-5859-4534-95da-672cc2be5865")
+	)
+	(wire
+		(pts
+			(xy 87.63 73.66) (xy 87.63 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87ccc285-8c2a-40d2-931f-f041c46aa19f")
 	)
 	(wire
 		(pts
@@ -1424,7 +1434,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 78.74) (xy 74.93 139.7)
+			(xy 54.61 78.74) (xy 54.61 139.7)
 		)
 		(stroke
 			(width 0)
@@ -1444,16 +1454,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 78.74) (xy 107.95 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e8ae709-4cd8-43e5-b852-2282047cd6c7")
-	)
-	(wire
-		(pts
 			(xy 149.86 114.3) (xy 179.07 114.3)
 		)
 		(stroke
@@ -1464,7 +1464,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 76.2) (xy 149.86 99.06)
+			(xy 163.83 76.2) (xy 163.83 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1484,7 +1484,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 99.06) (xy 179.07 99.06)
+			(xy 149.86 99.06) (xy 163.83 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1504,6 +1504,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 71.12) (xy 140.97 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a11c9597-782f-43a4-9df1-9bbb44c16d49")
+	)
+	(wire
+		(pts
 			(xy 185.42 113.03) (xy 185.42 118.11)
 		)
 		(stroke
@@ -1514,13 +1524,23 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 46.99) (xy 149.86 66.04)
+			(xy 163.83 45.72) (xy 163.83 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a5e093fb-232c-4ae4-85bd-0b48d0333bb6")
+	)
+	(wire
+		(pts
+			(xy 175.26 99.06) (xy 179.07 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad0ee541-92dc-48d2-b94f-2edd3572f009")
 	)
 	(wire
 		(pts
@@ -1534,7 +1554,17 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 139.7) (xy 204.47 139.7)
+			(xy 102.87 71.12) (xy 109.22 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b68a5347-25f8-45e8-aafd-32b00dbb1cf1")
+	)
+	(wire
+		(pts
+			(xy 54.61 139.7) (xy 204.47 139.7)
 		)
 		(stroke
 			(width 0)
@@ -1564,13 +1594,23 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 71.12) (xy 138.43 76.2)
+			(xy 148.59 71.12) (xy 153.67 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d594a815-0189-44b1-8fc6-c4fc867e025e")
+		(uuid "d9716c36-9828-4c82-b913-0852013769e5")
+	)
+	(wire
+		(pts
+			(xy 163.83 99.06) (xy 167.64 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb32b729-707f-4880-95ed-8781f4f51252")
 	)
 	(wire
 		(pts
@@ -1593,7 +1633,7 @@
 		(uuid "f894b2c9-4af8-48b3-a99d-2de595cf525d")
 	)
 	(label "CURRENT_FEEDBACK"
-		(at 87.63 78.74 0)
+		(at 67.31 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1603,7 +1643,7 @@
 		(uuid "05c99677-9748-4a9c-88bc-707cc91989e2")
 	)
 	(label "FET_GATE"
-		(at 134.62 71.12 0)
+		(at 133.35 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1611,16 +1651,6 @@
 			(justify left bottom)
 		)
 		(uuid "16116bbf-bfb7-4a4f-a089-36b896615694")
-	)
-	(label "CURR_SENSE"
-		(at 177.8 99.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "18e3f04c-da35-45c8-8142-1e77cbc78235")
 	)
 	(label "CURRENT_CONTROL_VOLTAGE"
 		(at 125.73 71.12 270)
@@ -1632,8 +1662,18 @@
 		)
 		(uuid "8e5a2c4d-1211-4520-acdd-e3270206207d")
 	)
+	(label "CURR_SENSE"
+		(at 165.1 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a5b4ad84-a6da-4877-af0e-4907612cf9d1")
+	)
 	(label "CURRENT_SET"
-		(at 88.9 63.5 0)
+		(at 68.58 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1644,7 +1684,7 @@
 	)
 	(hierarchical_label "Iset"
 		(shape input)
-		(at 59.69 63.5 180)
+		(at 39.37 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1666,7 +1706,7 @@
 	)
 	(hierarchical_label "I"
 		(shape input)
-		(at 149.86 46.99 90)
+		(at 163.83 45.72 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1676,16 +1716,33 @@
 		(uuid "766e95d2-2726-465d-80f4-a147e78e5d30")
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 185.42 93.98 0)
+		(lib_id "Device:R")
+		(at 113.03 71.12 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "03af82d0-d00b-4f01-be58-cd1aa5ba1752")
-		(property "Reference" "#PWR018"
-			(at 185.42 97.79 0)
+		(fields_autoplaced yes)
+		(uuid "055efbf0-8b1a-4239-9973-62a76c950c48")
+		(property "Reference" "R22"
+			(at 113.03 64.77 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 113.03 67.31 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 113.03 72.898 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1693,47 +1750,120 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+5V"
-			(at 185.7756 90.932 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 185.42 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 185.42 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 185.42 93.98 0)
+		(property "Datasheet" "~"
+			(at 113.03 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
+		)
+		(property "Description" "Resistor"
+			(at 113.03 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "HESTORE" ""
+			(at 113.03 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "91486326-4d80-418d-b614-897aeab56b66")
 		)
 		(pin "1"
-			(uuid "168d8ea9-35d1-44ab-88a2-22d728619784")
+			(uuid "c156526a-a6ad-469c-ae98-16109ba536d7")
 		)
 		(instances
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
-					(reference "#PWR018")
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 144.78 71.12 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0d66f371-21fa-4dad-9913-a719fc238542")
+		(property "Reference" "R27"
+			(at 144.78 64.77 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 144.78 67.31 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 144.78 72.898 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 144.78 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 144.78 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "HESTORE" ""
+			(at 144.78 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "921626d4-0abe-4282-b56d-7615daff858b")
+		)
+		(pin "1"
+			(uuid "29fd7cb1-0363-41bc-99d7-0ce729c2fa3c")
+		)
+		(instances
+			(project "smarter-discharger"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -1807,16 +1937,15 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:LMV324")
-		(at 115.57 71.12 0)
-		(unit 2)
+		(at 95.25 71.12 0)
+		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2552a0d0-c4ac-48d8-8f24-99f56af7d285")
+		(uuid "202830c5-af90-44f8-8a7c-a07eb3880e8d")
 		(property "Reference" "U1"
-			(at 115.57 60.96 0)
+			(at 95.504 79.502 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1824,7 +1953,7 @@
 			)
 		)
 		(property "Value" "LMV324"
-			(at 115.57 63.5 0)
+			(at 94.996 77.216 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1832,7 +1961,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 114.3 68.58 0)
+			(at 93.98 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1841,7 +1970,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lmv324.pdf"
-			(at 116.84 66.04 0)
+			(at 96.52 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1850,7 +1979,7 @@
 			)
 		)
 		(property "Description" "Quad Low-Voltage Rail-to-Rail Output Operational Amplifier, SOIC-14/SSOP-14"
-			(at 115.57 71.12 0)
+			(at 95.25 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1859,7 +1988,7 @@
 			)
 		)
 		(property "HESTORE" "100.396.54"
-			(at 115.57 71.12 0)
+			(at 95.25 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1868,59 +1997,59 @@
 			)
 		)
 		(pin "7"
-			(uuid "b3c031f8-2193-4c69-9830-bfed10d791da")
+			(uuid "9cf0b1b0-9f07-4cc1-a121-690445dcad40")
 		)
 		(pin "2"
-			(uuid "b51595c4-f926-4aa9-8c5f-1ce3a551369d")
+			(uuid "0179d0de-aff5-43ff-acdd-9f276b53f2ef")
 		)
 		(pin "13"
-			(uuid "8df8107c-3995-458d-ad35-1900c40fbf7b")
+			(uuid "8df8107c-3995-458d-ad35-1900c40fbf7c")
 		)
 		(pin "6"
-			(uuid "aa3fe208-c3db-4d21-9604-ac6ab9331b99")
+			(uuid "3eadfb1c-eeb5-4ecd-8869-f53b53d19cb0")
 		)
 		(pin "5"
-			(uuid "ec672b72-8988-4eb9-852e-8ff78db24183")
+			(uuid "c8ef777a-e45c-4e58-9fda-b31273c45b0c")
 		)
 		(pin "3"
-			(uuid "a9f62e83-b561-4135-a970-f3383b3b4061")
+			(uuid "72167090-f34a-48b2-b9b2-ccfb5007658b")
 		)
 		(pin "10"
-			(uuid "71627603-b4ec-46a4-bc5c-2f32b05c5859")
+			(uuid "71627603-b4ec-46a4-bc5c-2f32b05c585a")
 		)
 		(pin "8"
-			(uuid "d5eb1d65-2f0b-48a5-8ded-370b77ec7b3b")
+			(uuid "d5eb1d65-2f0b-48a5-8ded-370b77ec7b3c")
 		)
 		(pin "12"
-			(uuid "82b96ce3-07ed-4dcb-909c-700612344397")
+			(uuid "82b96ce3-07ed-4dcb-909c-700612344398")
 		)
 		(pin "11"
-			(uuid "9dbc8628-458b-4eeb-a52f-7f30b865ce57")
+			(uuid "9dbc8628-458b-4eeb-a52f-7f30b865ce58")
 		)
 		(pin "14"
-			(uuid "ffaeb37e-7d05-4da7-b962-b6bfb9a90fc0")
+			(uuid "ffaeb37e-7d05-4da7-b962-b6bfb9a90fc1")
 		)
 		(pin "9"
-			(uuid "99416cd3-b666-419c-b5e3-3b349d554646")
+			(uuid "99416cd3-b666-419c-b5e3-3b349d554647")
 		)
 		(pin "1"
-			(uuid "05eb4cec-1a80-40c2-a4b8-5c9a41ee7411")
+			(uuid "4df7db3a-04cd-4e3a-b958-0db4b3100f71")
 		)
 		(pin "4"
-			(uuid "946d8b10-a7cf-464e-bbd6-24a7be8b08fe")
+			(uuid "946d8b10-a7cf-464e-bbd6-24a7be8b08ff")
 		)
 		(instances
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
 					(reference "U1")
-					(unit 2)
+					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 138.43 80.01 180)
+		(at 153.67 80.01 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -1929,7 +2058,7 @@
 		(fields_autoplaced yes)
 		(uuid "5007a01e-515f-40cc-b808-06656a0ce1e1")
 		(property "Reference" "R7"
-			(at 140.97 80.0099 0)
+			(at 156.21 80.0099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1938,7 +2067,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 134.62 80.01 90)
+			(at 149.86 80.01 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1946,7 +2075,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 140.208 80.01 90)
+			(at 155.448 80.01 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1955,7 +2084,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 138.43 80.01 0)
+			(at 153.67 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1964,7 +2093,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 138.43 80.01 0)
+			(at 153.67 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1973,7 +2102,7 @@
 			)
 		)
 		(property "HESTORE" ""
-			(at 138.43 80.01 0)
+			(at 153.67 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2064,7 +2193,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 83.82 63.5 270)
+		(at 63.5 63.5 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -2073,7 +2202,7 @@
 		(fields_autoplaced yes)
 		(uuid "6de21b42-f652-44b5-a969-3f4d34a2bbff")
 		(property "Reference" "R4"
-			(at 83.82 57.15 90)
+			(at 63.5 57.15 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2081,7 +2210,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 83.82 59.69 90)
+			(at 63.5 59.69 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2089,7 +2218,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 83.82 61.722 90)
+			(at 63.5 61.722 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2098,7 +2227,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 83.82 63.5 0)
+			(at 63.5 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2107,7 +2236,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 83.82 63.5 0)
+			(at 63.5 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2116,7 +2245,7 @@
 			)
 		)
 		(property "HESTORE" ""
-			(at 83.82 63.5 0)
+			(at 63.5 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2296,8 +2425,74 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5VP")
+		(at 185.42 93.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7dc7cc3e-4368-4372-9a60-d312b209c486")
+		(property "Reference" "#PWR018"
+			(at 185.42 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5VP"
+			(at 185.42 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5VP\""
+			(at 185.42 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "79451d85-42d8-4c0c-ad8e-d71fa04a39b2")
+		)
+		(instances
+			(project "smarter-discharger"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Transistor_FET:IRLZ44N")
-		(at 147.32 71.12 0)
+		(at 161.29 71.12 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2306,7 +2501,7 @@
 		(fields_autoplaced yes)
 		(uuid "8b2ec727-192f-4910-9c53-d1e8359844e9")
 		(property "Reference" "Q1"
-			(at 153.67 69.8499 0)
+			(at 167.64 69.8499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2315,7 +2510,7 @@
 			)
 		)
 		(property "Value" "IRLZ44N"
-			(at 153.67 72.3899 0)
+			(at 167.64 72.3899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2324,7 +2519,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 152.4 73.025 0)
+			(at 166.37 73.025 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2335,7 +2530,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.irf.com/product-info/datasheets/data/irlz44n.pdf"
-			(at 152.4 74.93 0)
+			(at 166.37 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2345,7 +2540,7 @@
 			)
 		)
 		(property "Description" "47A Id, 55V Vds, 22mOhm Rds Single N-Channel HEXFET Power MOSFET, TO-220AB"
-			(at 147.32 71.12 0)
+			(at 161.29 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2354,7 +2549,7 @@
 			)
 		)
 		(property "HESTORE" "100.314.93"
-			(at 147.32 71.12 0)
+			(at 161.29 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2467,7 +2662,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 83.82 78.74 90)
+		(at 63.5 78.74 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -2476,7 +2671,7 @@
 		(fields_autoplaced yes)
 		(uuid "c2094eb9-9499-49f6-a26c-005fe697cd26")
 		(property "Reference" "R5"
-			(at 83.82 72.39 90)
+			(at 63.5 72.39 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2484,7 +2679,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 83.82 74.93 90)
+			(at 63.5 74.93 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2492,7 +2687,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 83.82 80.518 90)
+			(at 63.5 80.518 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2501,7 +2696,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 83.82 78.74 0)
+			(at 63.5 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2510,7 +2705,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 83.82 78.74 0)
+			(at 63.5 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2519,7 +2714,7 @@
 			)
 		)
 		(property "HESTORE" ""
-			(at 83.82 78.74 0)
+			(at 63.5 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2544,7 +2739,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 138.43 86.36 0)
+		(at 153.67 86.36 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2553,7 +2748,7 @@
 		(fields_autoplaced yes)
 		(uuid "dd5215ab-63ef-4899-adab-f6a3f8e8a21b")
 		(property "Reference" "#PWR016"
-			(at 138.43 92.71 0)
+			(at 153.67 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2562,7 +2757,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 138.43 91.44 0)
+			(at 153.67 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2570,7 +2765,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 138.43 86.36 0)
+			(at 153.67 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2579,7 +2774,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 86.36 0)
+			(at 153.67 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2588,7 +2783,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 138.43 86.36 0)
+			(at 153.67 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2603,6 +2798,83 @@
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
 					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 171.45 99.06 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fb2d4b57-6c75-4054-a9e5-6f2d97a2c3c2")
+		(property "Reference" "R28"
+			(at 171.45 92.71 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 171.45 95.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 171.45 100.838 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 171.45 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 171.45 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "HESTORE" ""
+			(at 171.45 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "4194b9a1-5fe3-4b1a-aba1-f6e9a925ef89")
+		)
+		(pin "1"
+			(uuid "99ffd1e7-2c67-494f-b996-bf1a48768ab5")
+		)
+		(instances
+			(project "smarter-discharger"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
+					(reference "R28")
 					(unit 1)
 				)
 			)
