@@ -248,7 +248,7 @@
 		(path "/00000000-0000-0000-0000-000056d71773")
 		(sheetname "/")
 		(sheetfile "smarter-discharger.kicad_sch")
-		(attr through_hole exclude_from_bom)
+		(attr through_hole)
 		(fp_line
 			(start 1.33 -1.33)
 			(end 1.33 0)
@@ -571,7 +571,7 @@
 		(path "/00000000-0000-0000-0000-000056d72f1c")
 		(sheetname "/")
 		(sheetfile "smarter-discharger.kicad_sch")
-		(attr through_hole exclude_from_bom)
+		(attr through_hole)
 		(fp_line
 			(start 1.33 -1.33)
 			(end 1.33 0)
@@ -872,7 +872,7 @@
 		(path "/00000000-0000-0000-0000-000056d72368")
 		(sheetname "/")
 		(sheetfile "smarter-discharger.kicad_sch")
-		(attr through_hole exclude_from_bom)
+		(attr through_hole)
 		(fp_line
 			(start 1.33 -1.33)
 			(end 1.33 0)
@@ -1217,7 +1217,7 @@
 		(path "/00000000-0000-0000-0000-000056d734d0")
 		(sheetname "/")
 		(sheetfile "smarter-discharger.kicad_sch")
-		(attr through_hole exclude_from_bom)
+		(attr through_hole)
 		(fp_line
 			(start 1.33 -1.33)
 			(end 1.33 0)
@@ -1536,7 +1536,7 @@
 		(path "/56245d4a-d94e-4e55-865b-00631319911a")
 		(sheetname "/")
 		(sheetfile "smarter-discharger.kicad_sch")
-		(attr through_hole exclude_from_bom)
+		(attr through_hole)
 		(fp_line
 			(start -3.12 3.92)
 			(end -3.12 -4.12)
@@ -2490,7 +2490,7 @@
 		(path "/48c2ef28-361a-4970-a724-5c050ad493b1/3a1ecc33-fc49-432a-908d-84b695906ead")
 		(sheetname "/Battery protection/")
 		(sheetfile "protection.kicad_sch")
-		(attr through_hole exclude_from_bom)
+		(attr through_hole)
 		(fp_line
 			(start 6.4 11.4)
 			(end -1.4 11.4)
@@ -3946,7 +3946,7 @@
 		(path "/ddfdad76-8458-465f-8ea9-225923c094de")
 		(sheetname "/")
 		(sheetfile "smarter-discharger.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.727064 0.91)
 			(end 0.727064 0.91)
@@ -4382,7 +4382,7 @@
 		(path "/904d313d-c644-4dd1-ad55-7172957c5cfc")
 		(sheetname "/")
 		(sheetfile "smarter-discharger.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.727064 -0.91)
 			(end 0.727064 -0.91)
@@ -4600,7 +4600,7 @@
 		(path "/e40d249a-432b-4d30-b37a-71ea20352fa9")
 		(sheetname "/")
 		(sheetfile "smarter-discharger.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.727064 -0.91)
 			(end 0.727064 -0.91)
@@ -5072,7 +5072,7 @@
 		(path "/48c2ef28-361a-4970-a724-5c050ad493b1/0f3af581-d433-4ed7-b747-d3229c3fa1f0")
 		(sheetname "/Battery protection/")
 		(sheetfile "protection.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -2.46 1.135)
 			(end -2.46 -1.135)
@@ -5516,7 +5516,7 @@
 		(path "/d9d9106f-19d8-4c8e-bf75-6b29ab37812e")
 		(sheetname "/")
 		(sheetfile "smarter-discharger.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.261253 0.735)
 			(end 0.261253 0.735)
@@ -6170,7 +6170,7 @@
 		(path "/48c2ef28-361a-4970-a724-5c050ad493b1/ff3146ed-caab-4eb1-96b5-141801f72076")
 		(sheetname "/Battery protection/")
 		(sheetfile "protection.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.727064 -0.91)
 			(end 0.727064 -0.91)
@@ -6606,7 +6606,7 @@
 		(path "/0252167a-a1ab-4d38-9d2e-5545dcb76ade/5007a01e-515f-40cc-b808-06656a0ce1e1")
 		(sheetname "/Programmable current sink/")
 		(sheetfile "current_sink.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.727064 -0.91)
 			(end 0.727064 -0.91)
@@ -6824,7 +6824,7 @@
 		(path "/0252167a-a1ab-4d38-9d2e-5545dcb76ade/7a74a69c-65ce-45e4-9af9-daa59a5da48e")
 		(sheetname "/Programmable current sink/")
 		(sheetfile "current_sink.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.727064 0.91)
 			(end 0.727064 0.91)
@@ -7042,7 +7042,7 @@
 		(path "/55fb53ae-515b-4a2c-8632-39a41d11968f")
 		(sheetname "/")
 		(sheetfile "smarter-discharger.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.727064 -0.91)
 			(end 0.727064 -0.91)
@@ -7260,7 +7260,7 @@
 		(path "/ec7f785e-ab54-418f-a6a5-791561bb8c87")
 		(sheetname "/")
 		(sheetfile "smarter-discharger.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.727064 -0.91)
 			(end 0.727064 -0.91)
@@ -7696,7 +7696,7 @@
 		(path "/42e9fb4d-aff0-430a-a3f9-a18b8d253369")
 		(sheetname "/")
 		(sheetfile "smarter-discharger.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.727064 0.91)
 			(end 0.727064 0.91)
@@ -7914,7 +7914,7 @@
 		(path "/48c2ef28-361a-4970-a724-5c050ad493b1/4b5de287-93e5-4339-90e1-9f40e5eb4499")
 		(sheetname "/Battery protection/")
 		(sheetfile "protection.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.727064 -0.91)
 			(end 0.727064 -0.91)
@@ -8557,7 +8557,7 @@
 		(path "/48c2ef28-361a-4970-a724-5c050ad493b1/0c2ae737-e6f8-41e2-9889-f6c86f0749c8")
 		(sheetname "/Battery protection/")
 		(sheetfile "protection.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start 0.76 -1.56)
 			(end -0.76 -1.56)
@@ -8901,7 +8901,7 @@
 		(path "/0252167a-a1ab-4d38-9d2e-5545dcb76ade/c2094eb9-9499-49f6-a26c-005fe697cd26")
 		(sheetname "/Programmable current sink/")
 		(sheetfile "current_sink.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.727064 -0.91)
 			(end 0.727064 -0.91)
@@ -9105,7 +9105,7 @@
 		(path "/fdbd6280-a4f7-4fb1-876a-ca7e83288512")
 		(sheetname "/")
 		(sheetfile "smarter-discharger.kicad_sch")
-		(attr smd exclude_from_bom dnp)
+		(attr smd dnp)
 		(fp_line
 			(start -0.261252 -0.735)
 			(end 0.261252 -0.735)
@@ -9981,7 +9981,7 @@
 		(path "/48c2ef28-361a-4970-a724-5c050ad493b1/cc676c24-6535-43f6-9efd-05990a118ee7")
 		(sheetname "/Battery protection/")
 		(sheetfile "protection.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.727064 0.91)
 			(end 0.727064 0.91)
@@ -10199,7 +10199,7 @@
 		(path "/48c2ef28-361a-4970-a724-5c050ad493b1/680c8d5f-aca0-4753-b18b-79d9318d9a93")
 		(sheetname "/Battery protection/")
 		(sheetfile "protection.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.727064 0.91)
 			(end 0.727064 0.91)
@@ -10839,7 +10839,7 @@
 		(path "/deb270ad-f7fb-4a7f-b7ca-5410db7a0367")
 		(sheetname "/")
 		(sheetfile "smarter-discharger.kicad_sch")
-		(attr smd exclude_from_bom dnp)
+		(attr smd dnp)
 		(fp_line
 			(start -0.261252 -0.735)
 			(end 0.261252 -0.735)
@@ -11071,7 +11071,7 @@
 		(path "/48c2ef28-361a-4970-a724-5c050ad493b1/aa17a746-7370-4cec-bef7-7684cac16371")
 		(sheetname "/Battery protection/")
 		(sheetfile "protection.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -2.46 -1.135)
 			(end 1.6 -1.135)
@@ -11529,7 +11529,7 @@
 		(path "/48c2ef28-361a-4970-a724-5c050ad493b1/0d7cb063-cad5-4cdf-8772-3bf8c2155865")
 		(sheetname "/Battery protection/")
 		(sheetfile "protection.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.727064 0.91)
 			(end 0.727064 0.91)
@@ -11747,7 +11747,7 @@
 		(path "/0252167a-a1ab-4d38-9d2e-5545dcb76ade/6de21b42-f652-44b5-a969-3f4d34a2bbff")
 		(sheetname "/Programmable current sink/")
 		(sheetfile "current_sink.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.727064 -0.91)
 			(end 0.727064 -0.91)
@@ -11965,7 +11965,7 @@
 		(path "/48c2ef28-361a-4970-a724-5c050ad493b1/505d7760-39fe-4eed-89e8-9c8248cbb78a")
 		(sheetname "/Battery protection/")
 		(sheetfile "protection.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.727064 0.91)
 			(end 0.727064 0.91)
@@ -12886,7 +12886,7 @@
 		(path "/94afa24a-c9a5-4096-b504-2295b855dbba")
 		(sheetname "/")
 		(sheetfile "smarter-discharger.kicad_sch")
-		(attr smd exclude_from_bom dnp)
+		(attr smd dnp)
 		(fp_line
 			(start -0.261252 0.735)
 			(end 0.261252 0.735)
@@ -13467,7 +13467,7 @@
 		(path "/48c2ef28-361a-4970-a724-5c050ad493b1/cf3970b7-0987-4fc8-b022-f31b24b8cb6e")
 		(sheetname "/Battery protection/")
 		(sheetfile "protection.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.727064 0.91)
 			(end 0.727064 0.91)
@@ -14121,7 +14121,7 @@
 		(path "/48c2ef28-361a-4970-a724-5c050ad493b1/eba76594-fb54-4a8d-b667-e214817e488d")
 		(sheetname "/Battery protection/")
 		(sheetfile "protection.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -0.727064 -0.91)
 			(end 0.727064 -0.91)

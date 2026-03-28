@@ -1784,6 +1784,12 @@
 			(uuid "c156526a-a6ad-469c-ae98-16109ba536d7")
 		)
 		(instances
+			(project "current_sink"
+				(path "/6574fd6a-09d2-41cc-abe8-9f85de5d0178"
+					(reference "R?")
+					(unit 1)
+				)
+			)
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
 					(reference "R22")
@@ -1861,6 +1867,12 @@
 			(uuid "29fd7cb1-0363-41bc-99d7-0ce729c2fa3c")
 		)
 		(instances
+			(project "current_sink"
+				(path "/6574fd6a-09d2-41cc-abe8-9f85de5d0178"
+					(reference "R?")
+					(unit 1)
+				)
+			)
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
 					(reference "R27")
@@ -1927,6 +1939,12 @@
 			(uuid "d2b04060-ab61-4e09-a43f-ed3dc0f38670")
 		)
 		(instances
+			(project "current_sink"
+				(path "/6574fd6a-09d2-41cc-abe8-9f85de5d0178"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
 					(reference "#PWR019")
@@ -2039,6 +2057,12 @@
 			(uuid "946d8b10-a7cf-464e-bbd6-24a7be8b08ff")
 		)
 		(instances
+			(project "current_sink"
+				(path "/6574fd6a-09d2-41cc-abe8-9f85de5d0178"
+					(reference "U?")
+					(unit 1)
+				)
+			)
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
 					(reference "U1")
@@ -2052,7 +2076,7 @@
 		(at 153.67 80.01 180)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -2117,6 +2141,12 @@
 			(uuid "c4c47b35-8dbf-4ead-a121-0f546f4669bd")
 		)
 		(instances
+			(project "current_sink"
+				(path "/6574fd6a-09d2-41cc-abe8-9f85de5d0178"
+					(reference "R?")
+					(unit 1)
+				)
+			)
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
 					(reference "R7")
@@ -2183,6 +2213,12 @@
 			(uuid "5b5b35bc-7667-46cf-96d4-187355dfbbe7")
 		)
 		(instances
+			(project "current_sink"
+				(path "/6574fd6a-09d2-41cc-abe8-9f85de5d0178"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
 					(reference "#PWR017")
@@ -2196,7 +2232,7 @@
 		(at 63.5 63.5 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -2260,6 +2296,12 @@
 			(uuid "328c9fd3-f410-4e57-b44c-af3f46bc9704")
 		)
 		(instances
+			(project "current_sink"
+				(path "/6574fd6a-09d2-41cc-abe8-9f85de5d0178"
+					(reference "R?")
+					(unit 1)
+				)
+			)
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
 					(reference "R4")
@@ -2339,6 +2381,12 @@
 			(uuid "ea802e77-3aa4-477d-93c2-0d5de78b991b")
 		)
 		(instances
+			(project "current_sink"
+				(path "/6574fd6a-09d2-41cc-abe8-9f85de5d0178"
+					(reference "R?")
+					(unit 1)
+				)
+			)
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
 					(reference "R8")
@@ -2352,7 +2400,7 @@
 		(at 129.54 71.12 90)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -2416,6 +2464,12 @@
 			(uuid "6d8288fd-261e-4c36-890b-def97d7016d1")
 		)
 		(instances
+			(project "current_sink"
+				(path "/6574fd6a-09d2-41cc-abe8-9f85de5d0178"
+					(reference "R?")
+					(unit 1)
+				)
+			)
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
 					(reference "R6")
@@ -2482,6 +2536,12 @@
 			(uuid "79451d85-42d8-4c0c-ad8e-d71fa04a39b2")
 		)
 		(instances
+			(project "current_sink"
+				(path "/6574fd6a-09d2-41cc-abe8-9f85de5d0178"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
 					(reference "#PWR018")
@@ -2567,6 +2627,12 @@
 			(uuid "fc623aed-65a7-4049-a9cc-75b39646d81d")
 		)
 		(instances
+			(project "current_sink"
+				(path "/6574fd6a-09d2-41cc-abe8-9f85de5d0178"
+					(reference "Q?")
+					(unit 1)
+				)
+			)
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
 					(reference "Q1")
@@ -2652,6 +2718,12 @@
 			(uuid "5f96be95-5c72-40fd-b213-a1794a8e84e6")
 		)
 		(instances
+			(project "current_sink"
+				(path "/6574fd6a-09d2-41cc-abe8-9f85de5d0178"
+					(reference "U?")
+					(unit 1)
+				)
+			)
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
 					(reference "U2")
@@ -2665,7 +2737,7 @@
 		(at 63.5 78.74 90)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -2729,6 +2801,12 @@
 			(uuid "80182e8c-e9b1-43ad-bff2-14de76dc97f0")
 		)
 		(instances
+			(project "current_sink"
+				(path "/6574fd6a-09d2-41cc-abe8-9f85de5d0178"
+					(reference "R?")
+					(unit 1)
+				)
+			)
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
 					(reference "R5")
@@ -2795,6 +2873,12 @@
 			(uuid "2c99a5b8-b4c2-48f3-aa43-7c0426667988")
 		)
 		(instances
+			(project "current_sink"
+				(path "/6574fd6a-09d2-41cc-abe8-9f85de5d0178"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
 					(reference "#PWR016")
@@ -2872,6 +2956,12 @@
 			(uuid "99ffd1e7-2c67-494f-b996-bf1a48768ab5")
 		)
 		(instances
+			(project "current_sink"
+				(path "/6574fd6a-09d2-41cc-abe8-9f85de5d0178"
+					(reference "R?")
+					(unit 1)
+				)
+			)
 			(project "smarter-discharger"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0252167a-a1ab-4d38-9d2e-5545dcb76ade"
 					(reference "R28")
@@ -2880,4 +2970,10 @@
 			)
 		)
 	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
 )

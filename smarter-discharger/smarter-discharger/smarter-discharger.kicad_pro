@@ -73,10 +73,6 @@
           "can't really help here"
         ],
         [
-          "unconnected_items|101720000|70840000|F.Cu|4|d8f4a69a-c57c-428e-8816-a21ba77bd958|fc92813a-de10-4276-a003-5c48fb0dd493",
-          "Connected in the relay"
-        ],
-        [
           "unconnected_items|151125582|95434062|F.Cu|4|8e848da9-30d1-4480-a4c0-2dfb495ab111|c9021773-d1fe-4179-8a15-7907610c0cd2",
           "Connected internal to the encoder"
         ]
